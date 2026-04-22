@@ -1,0 +1,25 @@
+.form-wide {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.form-wide input {
+  flex: 1 1 30%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.form-wide button {
+  background: #00e6e6;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
